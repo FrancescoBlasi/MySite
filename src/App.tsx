@@ -110,17 +110,24 @@ export default function App() {
               periodo: "2019",
               titolo: "Diploma di liceo scientifico",
               luogo: "Liceo M. Ramadù, Cisterna di Latina",
-              descrizione: "Liceo scientifico. Corsi di informatica extracurriculari.",
+              descrizione:
+                "Liceo scientifico. Corsi di informatica extracurriculari.",
             },
           ]}
         />
       </Sezione>
+      <Sezione id="progetti" titolo="Progetti">
+        <div className="grid gap-6 w-90 sm:grid-cols-2">
+          <a href="https://github.com/FrancescoBlasi/App-CV.git" className="rounded-lg border border-cobalt/30 pb-4 hover:border-cobalt transition hover:shadow-lg">
+            <h3 className="text-lg text-center rounded-t-lg font-semibold w-full bg-line text-ink px-2 pt-2 h-11">CV APP</h3>
+            <p className="text-muted text-justify p-2">
+              App CV realizzata con Swift per iOS.
+            </p>
+          </a>
+        </div>
+      </Sezione>
       <Sezione id="attivita" titolo="Fuori dal codice">
-        <ul className="max-w-prose space-y-4 leading-relaxed">
-          <li>
-            Atleta della nazionale di ginnastica aerobica dal 2017 al 2022: lì
-            ho imparato a lavorare in squadra e a dividere le responsabilità.
-          </li>
+        <ul className="list-disc pl-5">
           <li>
             Appassionato di videogiochi, da cui è nato il mio interesse per la
             programmazione.
@@ -128,7 +135,7 @@ export default function App() {
         </ul>
       </Sezione>
       <Sezione id="contatti" titolo="Contattami">
-        <ModuloContatti/>
+        <ModuloContatti />
       </Sezione>
     </div>
   );
