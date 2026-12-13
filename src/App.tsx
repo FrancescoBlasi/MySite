@@ -1,6 +1,7 @@
 import Sezione from "./components/Sezione";
 import Timeline from "./components/Timeline";
 import ModuloContatti from "./components/ModuloContatti";
+import { Analytics } from '@vercel/analytics/react'
 
 export default function App() {
   return (
@@ -137,6 +138,8 @@ export default function App() {
       <Sezione id="contatti" titolo="Contattami">
         <ModuloContatti />
       </Sezione>
+      <Analytics />
     </div>
+    
   );
 }
