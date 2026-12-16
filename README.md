@@ -17,7 +17,7 @@ npm install
 npm run dev
 ```
 
-Il sito sarà disponibile su `https://sito-cv-francesco.vercel.app`.
+Il sito sarà disponibile [QUI](https://sito-cv-francesco.vercel.app).
 
 ## Build di produzione
 
